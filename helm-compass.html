@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helm / Compass — Joel Paul</title>
+<meta name="description" content="Helm / Compass: a post-it wall for your TV, controlled from your phone. Free and open — run your own.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" sizes="32x32" href="assets/site/favicon-32.png">
+<link rel="icon" sizes="192x192" href="assets/site/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/site/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/site/signature.png" alt="Joel Paul"></a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="food.html">Food</a>
+      <a href="photos.html">Photos</a>
+    </nav>
+  </div>
+  <div class="metro-strip"><span></span><span></span><span></span><span></span></div>
+</header>
+
+<main class="wrap">
+<article class="page">
+  <p class="kicker k-green">Tool — run your own</p>
+  <h1>Helm / Compass</h1>
+
+  <p class="lede">A wall of post-it notes is the best task system ever invented: it's always visible, it never sends a notification, and moving a note feels like progress. Its only flaw is that you can't update it from the grocery store. So I put the wall on a TV.</p>
+
+  <h2>How it works</h2>
+  <p><strong>Helm</strong> is the display — four columns (To Do / Doing / Waiting / Done) that live on a TV screen. It's read-only and updates in real time. You point the TV's browser at it once and never touch it again.</p>
+  <p><strong>Compass</strong> is the controller — a page on your phone where you actually manage things: add tasks, star what matters (★), flag what's urgent (⚡), drag things between columns, organize by category. Change something on your phone in line at the store, and the wall at home updates before you're through checkout.</p>
+  <p>The result is a task system with the glanceability of paper and none of the ceremony of a "productivity app." It's ambient. You see your week every time you walk past the living room.</p>
+
+  <div class="placeholder">[screenshot pair goes here — Helm on the TV, Compass on the phone]</div>
+
+  <h2>Run your own</h2>
+  <p>Helm / Compass is a static web app backed by Firebase — no server to maintain, and Firebase's free tier is more than enough for a household. The code is open at <a href="https://github.com/jpaul156/helm-compass">github.com/jpaul156/helm-compass</a>, and it runs in demo mode with sample data out of the box, so you can try it before setting anything up.</p>
+  <p>Making it yours takes about fifteen minutes: create a free Firebase project, enable Google sign-in, paste your config into one file, and host it anywhere static files live (GitHub Pages works great). The README walks through every step.</p>
+  <div class="placeholder">[signup instructions go here — the hosted version currently locks reads/writes to my own Google account; once multi-user setup is enabled, this section explains how others sign in]</div>
+
+  <p class="backlink"><a href="index.html">← Back home</a></p>
+</article>
+</main>
+
+<footer class="site">
+  <div class="metro-strip"><span></span><span></span><span></span><span></span></div>
+  <div class="wrap">
+    <p class="motto">Be Kind / Stay Curious</p>
+    <p>Hand-built with plain HTML — no trackers, no frameworks, no monthly bill. Code on <a href="https://github.com/jpaul156/me">GitHub</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
