@@ -78,13 +78,22 @@
     <p class="kicker k-yellow">Everything else</p>
     <h2>The million random projects</h2>
     <p>Campaign logistics tools that quadrupled a delivery rate. A COVID dashboard built out of impatience. A backpack mount for yard signs. Matching SpongeBob and Patrick costumes. It's a long list, and it keeps growing.</p>
-    <p class="backlink"><a href="projects.html">Browse the shelf →</a></p>
+    <div class="carousel">
+      <a class="slide" href="projects.html#halloween">
+        <img src="assets/projects/halloween-spongebob-patrick.jpg" alt="Homemade SpongeBob and Patrick costumes" loading="lazy">
+        <span class="slide-cap">SpongeBob &amp; Patrick — five yards of pink felt</span>
+      </a>
+      <!-- add a slide here when a project gets a photo (drop the image in assets/projects/) -->
+    </div>
+    <p class="backlink"><a href="projects.html">Browse the full shelf — photos or not →</a></p>
   </section>
 
   <section>
     <p class="kicker k-green">Fuel</p>
     <h2>Ridiculous food</h2>
-    <p>I cook like I build: ambitiously, and with no regard for how long cleanup will take. Braciole, birria tacos, caramel-cheesecake-stuffed churros — the photographic evidence lives on the <a href="food.html">food page</a>.</p>
+    <p>I cook like I build: ambitiously, and with no regard for how long cleanup will take. Braciole, birria tacos, caramel-cheesecake-stuffed churros — the photographic evidence keeps growing.</p>
+    <div class="carousel" data-dir="assets/food" data-link="food.html"></div>
+    <p class="backlink"><a href="food.html">The whole spread →</a></p>
   </section>
 
 </main>
@@ -98,5 +107,6 @@
   </div>
 </footer>
 
+<script src="carousel.js"></script>
 </body>
 </html>

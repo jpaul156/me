@@ -170,6 +170,38 @@ dialog.lightbox img { max-width: 92vw; max-height: 82vh; border-radius: 4px; }
 dialog.lightbox figcaption { color: #f6f1e7; font-family: var(--sans); text-align: center; margin-top: .8rem; }
 dialog.lightbox::backdrop { background: transparent; }
 
+/* ---------- carousels ---------- */
+
+.carousel { position: relative; margin-top: 1.4rem; }
+.carousel .track {
+  display: flex; gap: .9rem; overflow-x: auto;
+  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; padding-bottom: .3rem;
+}
+.carousel .track::-webkit-scrollbar { display: none; }
+.carousel .slide {
+  flex: 0 0 auto; scroll-snap-align: start; display: block;
+  width: 250px; text-decoration: none; color: inherit;
+  background: var(--paper-raised); border: 1px solid var(--rule);
+  border-radius: 8px; overflow: hidden;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.carousel .slide:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(28,26,23,.1); }
+.carousel .slide img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.carousel .slide-cap {
+  display: block; font-family: var(--sans); font-size: .82rem;
+  padding: .5rem .7rem .6rem; line-height: 1.35;
+}
+.car-btn {
+  position: absolute; top: 80px; transform: translateY(-50%);
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--rule); background: var(--paper-raised); color: var(--ink);
+  font-size: 1rem; cursor: pointer; box-shadow: 0 2px 8px rgba(28,26,23,.15);
+}
+.car-btn:hover { background: var(--ink); color: var(--paper); }
+.car-btn.prev { left: -14px; }
+.car-btn.next { right: -14px; }
+
 /* ---------- video embed ---------- */
 
 .video { position: relative; aspect-ratio: 16 / 9; margin-top: 1.2rem; border-radius: 8px; overflow: hidden;

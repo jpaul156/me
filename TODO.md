@@ -40,6 +40,10 @@ HTML for `class="placeholder"` to find them all.
 
 ## Nice-to-haves
 
+- [ ] Photos for more of the random projects — the homepage carousel has only the Halloween
+      costume so far. Drop an image in `assets/projects/` and copy the slide pattern in
+      index.html (there's a comment marking the spot).
+
 - [ ] More GabeTreks episodes (the trailer promises a series…), and a page for the
       Mumbai → Trivandrum trip (Feb 2027) when it firms up.
 - [ ] A proper Open Graph preview image (og:image) so links shared to chats look good.
