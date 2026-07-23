@@ -172,31 +172,36 @@ dialog.lightbox::backdrop { background: transparent; }
 
 /* ---------- carousels ---------- */
 
-.carousel { position: relative; margin-top: 1.4rem; }
+.carousel { position: relative; margin-top: 1.2rem; }
 .carousel .track {
-  display: flex; gap: .9rem; overflow-x: auto;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  scrollbar-width: none; padding-bottom: .3rem;
+  display: flex; gap: .9rem; overflow-x: auto; align-items: center;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  padding: 1.1rem calc(50% - 130px) 1.1rem; /* lets the first/last slide reach center stage */
 }
 .carousel .track::-webkit-scrollbar { display: none; }
 .carousel .slide {
-  flex: 0 0 auto; scroll-snap-align: start; display: block;
-  width: 250px; text-decoration: none; color: inherit;
+  flex: 0 0 auto; display: block;
+  width: 260px; text-decoration: none; color: inherit;
   background: var(--paper-raised); border: 1px solid var(--rule);
   border-radius: 8px; overflow: hidden;
-  transition: transform .12s ease, box-shadow .12s ease;
+  transform: scale(.84); opacity: .55;
+  transition: transform .35s ease, opacity .35s ease, box-shadow .35s ease;
 }
-.carousel .slide:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(28,26,23,.1); }
-.carousel .slide img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.carousel .slide.active {
+  transform: scale(1.06); opacity: 1; z-index: 1;
+  box-shadow: 0 10px 26px rgba(28,26,23,.18);
+}
+.carousel .slide img { width: 100%; height: 195px; object-fit: cover; display: block; }
 .carousel .slide-cap {
   display: block; font-family: var(--sans); font-size: .82rem;
   padding: .5rem .7rem .6rem; line-height: 1.35;
 }
 .car-btn {
-  position: absolute; top: 80px; transform: translateY(-50%);
+  position: absolute; top: 50%; transform: translateY(-50%);
   width: 40px; height: 40px; border-radius: 50%;
   border: 1px solid var(--rule); background: var(--paper-raised); color: var(--ink);
   font-size: 1rem; cursor: pointer; box-shadow: 0 2px 8px rgba(28,26,23,.15);
+  z-index: 2;
 }
 .car-btn:hover { background: var(--ink); color: var(--paper); }
 .car-btn.prev { left: -14px; }

@@ -13,8 +13,7 @@ HTML for `class="placeholder"` to find them all.
 - [ ] **Helm / Compass** ([helm-compass.html](helm-compass.html)) — screenshot pair (TV + phone).
 - [ ] **Bounty Board** ([bounty-board.html](bounty-board.html)) — screenshot of the board; confirm
       the description matches how you actually use it with Gabe.
-- [ ] **RCV talk** ([projects.html](projects.html)) — link to the talk video (was on the old Wix
-      site via Cape Cod Community Media Center / League of Women Voters).
+- [x] **RCV talk** — linked (youtube.com/watch?v=EZCMVLE3LjM).
 - [ ] **Photo captions** — I drafted captions in `assets/me/captions.json` from looking at the
       photos; reword them in your own voice.
 - [ ] Decide on the `assets/food/extra/` photos (currently local-only, not published).
@@ -40,9 +39,8 @@ HTML for `class="placeholder"` to find them all.
 
 ## Nice-to-haves
 
-- [ ] Photos for more of the random projects — the homepage carousel has only the Halloween
-      costume so far. Drop an image in `assets/projects/` and copy the slide pattern in
-      index.html (there's a comment marking the spot).
+- [x] Photos for the random projects — six slides in the homepage carousel now. To add more,
+      drop an image in `assets/projects/` and copy the slide pattern in index.html.
 
 - [ ] More GabeTreks episodes (the trailer promises a series…), and a page for the
       Mumbai → Trivandrum trip (Feb 2027) when it firms up.
