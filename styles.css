@@ -96,9 +96,30 @@ section + section { border-top: 1px solid var(--rule); }
 
 /* ---------- hero ---------- */
 
-.hero { padding: 3.2rem 0 2.6rem; }
-.hero .sig { height: 110px; width: auto; margin-bottom: 1.2rem; }
+.hero {
+  padding: 3rem 0 2.4rem;
+  display: grid;
+  grid-template-columns: 11fr 9fr;
+  align-items: center;
+}
 .hero p.lede { font-size: 1.22rem; max-width: 40rem; }
+.hero p.lede + p.lede { margin-top: 1rem; }
+.hero-text { position: relative; z-index: 1; }
+/* the photo fades out of the paper — gradient mask on its leading edge */
+.hero-img { margin-left: -7rem; }
+.hero-img img {
+  width: 100%; display: block;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 55%);
+}
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-img { margin-left: 0; margin-top: -1rem; }
+  .hero-img img {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+  }
+}
 
 /* ---------- cards ---------- */
 
